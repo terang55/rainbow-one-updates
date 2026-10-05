@@ -1,11 +1,11 @@
 {
-  "latest_version": "1.941",
-  "release_date": "2026.09.30",
+  "latest_version": "1.942",
+  "release_date": "2026.10.05",
   "download": {
     "windows": {
-      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.941/rainbow_one_v1.941.exe",
+      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.942/rainbow_one_v1.942.exe",
       "size_mb": 313,
-      "sha256": "67899c2b71c043cdbaf882d783fd44ce5e763370c79db9791156ee1c66965671"
+      "sha256": "8b8f275fe6c4eb677ae2bf0c9a738531d3c820a91d317def2ecb7c9cdca24b06"
     }
   },
   "changelog": {
@@ -22,6 +22,8 @@
         "category": "improvement",
         "title": "⚡ 개선 사항",
         "items": [
+          "Chrome 실행용 폴더를 별도로 만들고 사용 가능한지 먼저 확인하도록 개선했습니다.",
+          "폴더 사용에 문제가 있으면 다른 위치에서 다시 준비하고 확인 결과를 기록합니다.",
           "Chrome가 자동으로 업데이트되어도 현재 설치된 브라우저에 맞춰 접속하도록 개선했습니다.",
           "브라우저와 드라이버 버전이 맞지 않으면 실제 사용 중인 버전에 맞춰 한 번 더 시도합니다.",
           "재시도 때는 Chrome을 직접 연결하는 방식도 사용해 일부 PC의 실행 충돌을 줄입니다.",
@@ -42,6 +44,6 @@
   "update_policy": {
     "force_update": false,
     "minimum_version": "0.80",
-    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.941"
+    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.942"
   }
 }
