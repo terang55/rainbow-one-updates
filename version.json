@@ -1,11 +1,11 @@
 {
-  "latest_version": "1.942",
-  "release_date": "2026.10.05",
+  "latest_version": "1.945",
+  "release_date": "2026.12.02",
   "download": {
     "windows": {
-      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.942/rainbow_one_v1.942.exe",
+      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.945/rainbow_one_v1.945.exe",
       "size_mb": 313,
-      "sha256": "8b8f275fe6c4eb677ae2bf0c9a738531d3c820a91d317def2ecb7c9cdca24b06"
+      "sha256": "a1e4d0bab1937c27671375d03390bfd9798353ba25285720ea9bb3de9e17b6e1"
     }
   },
   "changelog": {
@@ -14,6 +14,7 @@
         "category": "feature",
         "title": "🎉 새 기능",
         "items": [
+          "Chrome 실행 폴더 설정을 보강하고, 실행 실패 시 다른 위치의 새 폴더로 다시 시도합니다.",
           "실행 문제가 있는 PC에서 Chrome 창을 보면서 원인을 확인할 수 있는 진단 실행 기능을 추가했습니다.",
           "우회 브라우저가 시작되지 않으면 새 임시 프로필로 한 번 더 재시도합니다."
         ]
@@ -22,6 +23,11 @@
         "category": "improvement",
         "title": "⚡ 개선 사항",
         "items": [
+          "네이버 화면 변경으로 매물이 0건으로 나오던 문제를 개선했습니다.",
+          "묶음 매물을 펼쳐 가격, 설명과 중개사 정보를 가져오도록 보강했습니다.",
+          "기존 매물 화면도 계속 지원하며, 광고가 매물 링크로 섞이지 않도록 개선했습니다.",
+          "Chrome 창을 정상 위치에서 연결한 뒤 숨기도록 바꿔 실행 안정성을 보강했습니다.",
+          "창을 숨기지 못하더라도 연결된 브라우저로 작업을 계속하도록 개선했습니다.",
           "Chrome 실행용 폴더를 별도로 만들고 사용 가능한지 먼저 확인하도록 개선했습니다.",
           "폴더 사용에 문제가 있으면 다른 위치에서 다시 준비하고 확인 결과를 기록합니다.",
           "Chrome가 자동으로 업데이트되어도 현재 설치된 브라우저에 맞춰 접속하도록 개선했습니다.",
@@ -36,6 +42,7 @@
         "category": "bugfix",
         "title": "🔨 버그 수정",
         "items": [
+          "실제 실행 파일과 버전을 기록해 오류 원인 확인을 쉽게 했습니다.",
           "Chrome 실행 오류 기록을 따로 저장해 문제 확인을 쉽게 했습니다."
         ]
       }
@@ -44,6 +51,6 @@
   "update_policy": {
     "force_update": false,
     "minimum_version": "0.80",
-    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.942"
+    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.945"
   }
 }
