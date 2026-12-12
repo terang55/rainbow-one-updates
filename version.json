@@ -1,29 +1,34 @@
 {
-  "latest_version": "1.947",
+  "latest_version": "1.95",
   "release_date": "2026.12.12",
   "download": {
     "windows": {
-      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.947/rainbow_one_v1.947.exe",
+      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.95/rainbow_one_v1.95.exe",
       "size_mb": 313,
-      "sha256": "0eb5a10c956d464d3d6ba2d4bf257f09bf7470556c7e0c13481a1054541b1d8c"
+      "sha256": "2d60855f68a873502e6950b6cf18692a22c4f6efb447e8288334569572253e14"
     }
   },
   "changelog": {
     "changes": [
       {
+        "category": "feature",
+        "title": "🎉 새 기능",
+        "items": [
+          "기존 엑셀 파일에 새 시트를 추가하는 방식을 1.946 버전과 동일하게 되돌렸습니다."
+        ]
+      },
+      {
         "category": "improvement",
         "title": "⚡ 개선 사항",
         "items": [
-          "단지 전체 세대수와 배정 초등학교를 더 정확하게 표시합니다.",
-          "매물이 많은 단지에서 묶음 매물을 펼칠 때 반복 작업을 줄였습니다.",
-          "업데이트 다운로드를 취소할 수 있고, 파일이 정상인지 확인한 뒤 교체합니다."
+          "1.947 사용자는 자동 업데이트 알림이 표시되지 않으므로 1.95 실행 파일을 직접 내려받아 주세요."
         ]
       },
       {
         "category": "bugfix",
         "title": "🔨 버그 수정",
         "items": [
-          "엑셀 저장 중 오류가 나도 기존 누적 파일을 보호합니다."
+          "엑셀을 닫아도 파일이 열려 있다고 나오며 저장되지 않던 문제를 수정했습니다."
         ]
       }
     ]
@@ -31,6 +36,6 @@
   "update_policy": {
     "force_update": false,
     "minimum_version": "0.80",
-    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.947"
+    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.95"
   }
 }
