@@ -1,11 +1,11 @@
 {
-  "latest_version": "1.95",
+  "latest_version": "1.950",
   "release_date": "2026.12.12",
   "download": {
     "windows": {
-      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.95/rainbow_one_v1.95.exe",
+      "url": "https://github.com/terang55/rainbow-one-updates/releases/download/v1.950/rainbow_one_v1.950.exe",
       "size_mb": 313,
-      "sha256": "2d60855f68a873502e6950b6cf18692a22c4f6efb447e8288334569572253e14"
+      "sha256": "a779a7c18d23dff01f9dbac2ecc73dc87137eac3af35c8cbe3ec55358ff15bb3"
     }
   },
   "changelog": {
@@ -14,14 +14,7 @@
         "category": "feature",
         "title": "🎉 새 기능",
         "items": [
-          "기존 엑셀 파일에 새 시트를 추가하는 방식을 1.946 버전과 동일하게 되돌렸습니다."
-        ]
-      },
-      {
-        "category": "improvement",
-        "title": "⚡ 개선 사항",
-        "items": [
-          "1.947 사용자는 자동 업데이트 알림이 표시되지 않으므로 1.95 실행 파일을 직접 내려받아 주세요."
+          "이전 버전에서 새 업데이트 알림이 표시되지 않던 문제를 해결했습니다."
         ]
       },
       {
@@ -36,6 +29,6 @@
   "update_policy": {
     "force_update": false,
     "minimum_version": "0.80",
-    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.95"
+    "release_notes_url": "https://github.com/terang55/rainbow-one-updates/releases/tag/v1.950"
   }
 }
